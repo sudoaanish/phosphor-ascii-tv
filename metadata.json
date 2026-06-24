@@ -1,0 +1,8 @@
+{
+  "name": "Video to ASCII Converter CLI",
+  "description": "A high-performance real-time video and YouTube terminal-styled ASCII art converter with customizable character sets, dynamic FPS/resolution scaling, and seamless playback.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
